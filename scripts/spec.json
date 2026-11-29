@@ -1,0 +1,40 @@
+{
+ "columns": ["Negative_Nil_income_Tot", "HI_1_149_Tot", "HI_150_299_Tot", "HI_300_399_Tot", "HI_400_499_Tot", "HI_500_649_Tot", "HI_650_799_Tot", "HI_800_999_Tot", "HI_1000_1249_Tot", "HI_1250_1499_Tot", "HI_1500_1749_Tot", "HI_1750_1999_Tot", "HI_2000_2499_Tot", "HI_2500_2999_Tot", "HI_3000_3499_Tot", "HI_3500_3999_Tot", "HI_4000_more_Tot", "Partial_income_stated_Tot", "All_incomes_not_stated_Tot", "Tot_Tot"],
+ "breaks": [1000, 1400, 1800, 2200, 2600],
+ "palette": "viridis",
+ "probe": {
+  "title": "Households by weekly household income, 2021 Census",
+  "what": "households",
+  "place": "Greater Adelaide",
+  "radius": 800,
+  "format": { "kind": "currency", "suffix": " a week" },
+  "bands": [
+   { "label": "Under $500", "columns": ["Negative_Nil_income_Tot", "HI_1_149_Tot", "HI_150_299_Tot", "HI_300_399_Tot", "HI_400_499_Tot"], "lo": 0, "hi": 500 },
+   { "label": "$500–999", "columns": ["HI_500_649_Tot", "HI_650_799_Tot", "HI_800_999_Tot"], "lo": 500, "hi": 1000 },
+   { "label": "$1,000–1,499", "columns": ["HI_1000_1249_Tot", "HI_1250_1499_Tot"], "lo": 1000, "hi": 1500 },
+   { "label": "$1,500–1,999", "columns": ["HI_1500_1749_Tot", "HI_1750_1999_Tot"], "lo": 1500, "hi": 2000 },
+   { "label": "$2,000–2,999", "columns": ["HI_2000_2499_Tot", "HI_2500_2999_Tot"], "lo": 2000, "hi": 3000 },
+   { "label": "$3,000–3,999", "columns": ["HI_3000_3499_Tot", "HI_3500_3999_Tot"], "lo": 3000, "hi": 4000 },
+   { "label": "$4,000+", "columns": ["HI_4000_more_Tot"], "lo": 4000 }
+  ],
+  "medianBands": [
+   { "label": "Nil", "columns": ["Negative_Nil_income_Tot"], "lo": 0, "hi": 0 },
+   { "label": "1", "columns": ["HI_1_149_Tot"], "lo": 0, "hi": 150 },
+   { "label": "150", "columns": ["HI_150_299_Tot"], "lo": 150, "hi": 300 },
+   { "label": "300", "columns": ["HI_300_399_Tot"], "lo": 300, "hi": 400 },
+   { "label": "400", "columns": ["HI_400_499_Tot"], "lo": 400, "hi": 500 },
+   { "label": "500", "columns": ["HI_500_649_Tot"], "lo": 500, "hi": 650 },
+   { "label": "650", "columns": ["HI_650_799_Tot"], "lo": 650, "hi": 800 },
+   { "label": "800", "columns": ["HI_800_999_Tot"], "lo": 800, "hi": 1000 },
+   { "label": "1000", "columns": ["HI_1000_1249_Tot"], "lo": 1000, "hi": 1250 },
+   { "label": "1250", "columns": ["HI_1250_1499_Tot"], "lo": 1250, "hi": 1500 },
+   { "label": "1500", "columns": ["HI_1500_1749_Tot"], "lo": 1500, "hi": 1750 },
+   { "label": "1750", "columns": ["HI_1750_1999_Tot"], "lo": 1750, "hi": 2000 },
+   { "label": "2000", "columns": ["HI_2000_2499_Tot"], "lo": 2000, "hi": 2500 },
+   { "label": "2500", "columns": ["HI_2500_2999_Tot"], "lo": 2500, "hi": 3000 },
+   { "label": "3000", "columns": ["HI_3000_3499_Tot"], "lo": 3000, "hi": 3500 },
+   { "label": "3500", "columns": ["HI_3500_3999_Tot"], "lo": 3500, "hi": 4000 },
+   { "label": "4000", "columns": ["HI_4000_more_Tot"], "lo": 4000 }
+  ]
+ }
+}

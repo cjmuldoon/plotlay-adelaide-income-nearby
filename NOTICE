@@ -1,0 +1,16 @@
+Household income within 800 m of anywhere in Adelaide. Copyright 2026 Craig Muldoon. Made with Plotlay (https://www.getplotlay.com).
+
+DATA (data/)
+  Derived from the Australian Bureau of Statistics, Census of Population and Housing 2021, General Community Profile
+  table G33 by SA1, and the Australian Statistical Geography Standard Edition 3 (SA1s), Creative Commons Attribution 4.0
+  International. The derived tables and outlines are shared under the same licence (LICENSE-DATA). Please credit:
+  "Australian Bureau of Statistics, Census 2021 (CC BY 4.0); circles by Plotlay (getplotlay.com)".
+
+VISUALS (visuals/)
+  Creative Commons Attribution 4.0 International. Keep this credit with them: "Plotlay (getplotlay.com). Census 2021 and
+  SA1 outlines: Australian Bureau of Statistics, CC BY 4.0. Base map: (c) OpenStreetMap contributors, ODbL, Protomaps."
+
+CODE (scripts/)
+  MIT licence (LICENSE).
+
+This is independent work using open data, not endorsed by the Australian Bureau of Statistics.

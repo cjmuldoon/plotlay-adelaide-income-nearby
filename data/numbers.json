@@ -1,0 +1,260 @@
+{
+ "path": [
+  {
+   "lat": -34.96088,
+   "lng": 138.60201,
+   "pin": true,
+   "label": "Unley Park"
+  },
+  {
+   "lat": -34.73733,
+   "lng": 138.66768,
+   "label": "Elizabeth Grove"
+  }
+ ],
+ "views": [
+  {
+   "name": "Greater Adelaide",
+   "note": "All 3,219 SA1s, coloured by median weekly household income, 2021 Census",
+   "center": [
+    -34.9,
+    138.62
+   ],
+   "zoom": 10
+  },
+  {
+   "name": "The inner south",
+   "note": "Unley Park, Malvern and Hyde Park",
+   "center": [
+    -34.955,
+    138.605
+   ],
+   "zoom": 13
+  },
+  {
+   "name": "Elizabeth",
+   "note": "Elizabeth South, Elizabeth Grove and Elizabeth Vale",
+   "center": [
+    -34.735,
+    138.665
+   ],
+   "zoom": 13
+  }
+ ],
+ "places": [
+  {
+   "key": "unley",
+   "name": "Unley Park",
+   "lat": -34.96088,
+   "lng": 138.60201,
+   "radius_m": 800,
+   "households": 1560,
+   "median": 2499,
+   "areas": 20,
+   "cut": 18,
+   "top_pct": 35.3,
+   "under_500_pct": 6.5,
+   "bands": [
+    {
+     "label": "Under $500",
+     "pct": 6.5,
+     "all_pct": 12.7
+    },
+    {
+     "label": "$500–999",
+     "pct": 11.9,
+     "all_pct": 19.2
+    },
+    {
+     "label": "$1,000–1,499",
+     "pct": 11.4,
+     "all_pct": 16.6
+    },
+    {
+     "label": "$1,500–1,999",
+     "pct": 10.6,
+     "all_pct": 12.3
+    },
+    {
+     "label": "$2,000–2,999",
+     "pct": 15,
+     "all_pct": 19.7
+    },
+    {
+     "label": "$3,000–3,999",
+     "pct": 9.4,
+     "all_pct": 9.8
+    },
+    {
+     "label": "$4,000+",
+     "pct": 35.3,
+     "all_pct": 9.6
+    }
+   ],
+   "ms": 0.056
+  },
+  {
+   "key": "elizabeth",
+   "name": "Elizabeth Grove",
+   "lat": -34.73733,
+   "lng": 138.66768,
+   "radius_m": 800,
+   "households": 1359,
+   "median": 782,
+   "areas": 20,
+   "cut": 18,
+   "top_pct": 1,
+   "under_500_pct": 30.2,
+   "bands": [
+    {
+     "label": "Under $500",
+     "pct": 30.2,
+     "all_pct": 12.7
+    },
+    {
+     "label": "$500–999",
+     "pct": 33.3,
+     "all_pct": 19.2
+    },
+    {
+     "label": "$1,000–1,499",
+     "pct": 18.7,
+     "all_pct": 16.6
+    },
+    {
+     "label": "$1,500–1,999",
+     "pct": 7.9,
+     "all_pct": 12.3
+    },
+    {
+     "label": "$2,000–2,999",
+     "pct": 7.1,
+     "all_pct": 19.7
+    },
+    {
+     "label": "$3,000–3,999",
+     "pct": 1.7,
+     "all_pct": 9.8
+    },
+    {
+     "label": "$4,000+",
+     "pct": 1,
+     "all_pct": 9.6
+    }
+   ],
+   "ms": 0.027
+  },
+  {
+   "key": "city",
+   "name": "Adelaide city centre",
+   "lat": -34.92482,
+   "lng": 138.59764,
+   "radius_m": 800,
+   "households": 2515,
+   "median": 1042,
+   "areas": 30,
+   "cut": 23,
+   "top_pct": 5.5,
+   "under_500_pct": 30.6,
+   "bands": [
+    {
+     "label": "Under $500",
+     "pct": 30.6,
+     "all_pct": 12.7
+    },
+    {
+     "label": "$500–999",
+     "pct": 17.8,
+     "all_pct": 19.2
+    },
+    {
+     "label": "$1,000–1,499",
+     "pct": 17.4,
+     "all_pct": 16.6
+    },
+    {
+     "label": "$1,500–1,999",
+     "pct": 10.7,
+     "all_pct": 12.3
+    },
+    {
+     "label": "$2,000–2,999",
+     "pct": 13.1,
+     "all_pct": 19.7
+    },
+    {
+     "label": "$3,000–3,999",
+     "pct": 4.9,
+     "all_pct": 9.8
+    },
+    {
+     "label": "$4,000+",
+     "pct": 5.5,
+     "all_pct": 9.6
+    }
+   ],
+   "ms": 0.027
+  }
+ ],
+ "elizabeth_2km": {
+  "radius_m": 2000,
+  "households": 5114,
+  "median": 951,
+  "areas": 50,
+  "cut": 28,
+  "top_pct": 1.8,
+  "under_500_pct": 23.6,
+  "bands": [
+   {
+    "label": "Under $500",
+    "pct": 23.6,
+    "all_pct": 12.7
+   },
+   {
+    "label": "$500–999",
+    "pct": 29.1,
+    "all_pct": 19.2
+   },
+   {
+    "label": "$1,000–1,499",
+    "pct": 19.9,
+    "all_pct": 16.6
+   },
+   {
+    "label": "$1,500–1,999",
+    "pct": 10.3,
+    "all_pct": 12.3
+   },
+   {
+    "label": "$2,000–2,999",
+    "pct": 11.2,
+    "all_pct": 19.7
+   },
+   {
+    "label": "$3,000–3,999",
+    "pct": 4.1,
+    "all_pct": 9.8
+   },
+   {
+    "label": "$4,000+",
+    "pct": 1.8,
+    "all_pct": 9.6
+   }
+  ],
+  "ms": 0.032
+ },
+ "all": {
+  "households_in_bands": 499077,
+  "median": 1559,
+  "areas": 3219,
+  "sa1_total_households": 536156,
+  "abs_published_median": 1548,
+  "top_pct": 9.6,
+  "under_500_pct": 12.7
+ },
+ "ratio": 3.2,
+ "speed": {
+  "circles": 32804,
+  "each_ms": 0.012
+ }
+}
