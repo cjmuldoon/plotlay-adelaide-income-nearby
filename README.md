@@ -4,7 +4,7 @@ Households within 800 m of any spot in Greater Adelaide, by weekly household inc
 
 ![Unley Park (A) against Elizabeth Grove (B), 800 m round each, in Plotlay](visuals/hero_16x9.jpg)
 
-**Round Unley Park the middle household takes home $2,499 a week (1,560 households within 800 m). Round Elizabeth Grove it is $782 (1,359 households). For all of Greater Adelaide, $1,559.** 35.3% of households round Unley Park are in the top band, $4,000 a week or more; 30.2% round Elizabeth Grove are under $500.
+**Round Unley Park the middle household has an income of $2,499 a week (1,560 households within 800 m). Round Elizabeth Grove it is $782 (1,359 households). For all of Greater Adelaide, $1,559.** 35.3% of households round Unley Park are in the top band, $4,000 a week or more; 30.2% round Elizabeth Grove are under $500.
 
 [![Open in Plotlay](https://img.shields.io/badge/Open_in-Plotlay-1d4f91)](https://app.plotlay.io/?example=adelaide-income-nearby&as=client)
 
